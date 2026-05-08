@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Mushahid\\Downloads\\HotelManagement\\HotelManagement\\wwwroot\\images\\room-deluxe.svg",
+      "PackagePath": "staticwebassets\\images\\room-deluxe.svg"
+    },
+    {
+      "Id": "C:\\Users\\Mushahid\\Downloads\\HotelManagement\\HotelManagement\\wwwroot\\images\\room-family.svg",
+      "PackagePath": "staticwebassets\\images\\room-family.svg"
+    },
+    {
+      "Id": "C:\\Users\\Mushahid\\Downloads\\HotelManagement\\HotelManagement\\wwwroot\\images\\room-presidential.svg",
+      "PackagePath": "staticwebassets\\images\\room-presidential.svg"
+    },
+    {
+      "Id": "C:\\Users\\Mushahid\\Downloads\\HotelManagement\\HotelManagement\\wwwroot\\images\\room-standard.svg",
+      "PackagePath": "staticwebassets\\images\\room-standard.svg"
+    },
+    {
+      "Id": "C:\\Users\\Mushahid\\Downloads\\HotelManagement\\HotelManagement\\wwwroot\\images\\room-suite.svg",
+      "PackagePath": "staticwebassets\\images\\room-suite.svg"
+    },
+    {
+      "Id": "C:\\Users\\Mushahid\\Downloads\\HotelManagement\\HotelManagement\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.HotelManagement.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.HotelManagement.props",
+      "PackagePath": "build\\HotelManagement.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.HotelManagement.props",
+      "PackagePath": "buildMultiTargeting\\HotelManagement.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.HotelManagement.props",
+      "PackagePath": "buildTransitive\\HotelManagement.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
